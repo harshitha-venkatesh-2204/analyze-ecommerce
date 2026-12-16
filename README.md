@@ -1,4 +1,4 @@
-# Analyze E-commerce 🛒📊
+# Analyze E-commerce
 
 A hands-on data engineering and analytics project demonstrating both OLTP and OLAP operations on a real-world e-commerce dataset. This full-stack solution leverages SQL, NoSQL, and graph databases to deliver powerful insights through interactive dashboards and well-structured data pipelines.
 
@@ -7,7 +7,7 @@ A hands-on data engineering and analytics project demonstrating both OLTP and OL
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This project focuses on analyzing e-commerce business performance using a dual-layered database architecture:
 
